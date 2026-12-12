@@ -16,14 +16,14 @@ RenderSettings:
   serializedVersion: 10
   m_Fog: 0
   m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
-  m_FogMode: 3
-  m_FogDensity: 0.01
+  m_FogMode: 1
+  m_FogDensity: 0.082
   m_LinearFogStart: 0
   m_LinearFogEnd: 300
   m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
   m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
   m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
-  m_AmbientIntensity: 0.5
+  m_AmbientIntensity: 0.6
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
   m_SkyboxMaterial: {fileID: 2100000, guid: 06384bdb10dab9b44a61e4983b18929c, type: 2}
@@ -37,7 +37,7 @@ RenderSettings:
   m_ReflectionBounces: 1
   m_ReflectionIntensity: 0.2
   m_CustomReflection: {fileID: 0}
-  m_Sun: {fileID: 0}
+  m_Sun: {fileID: 966580169}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -266,7 +266,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3433602240187822889, guid: 1b8b0bd9cd5a07a48ae0e796566ec2c0, type: 3}
       propertyPath: m_Name
-      value: TireSpray (2)
+      value: TireSprayFX (2)
       objectReference: {fileID: 0}
     - target: {fileID: 5247037608205611746, guid: 1b8b0bd9cd5a07a48ae0e796566ec2c0, type: 3}
       propertyPath: m_LocalPosition.x
@@ -385,7 +385,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3433602240187822889, guid: 1b8b0bd9cd5a07a48ae0e796566ec2c0, type: 3}
       propertyPath: m_Name
-      value: TireSpray (4)
+      value: TireSprayFX (4)
       objectReference: {fileID: 0}
     - target: {fileID: 5247037608205611746, guid: 1b8b0bd9cd5a07a48ae0e796566ec2c0, type: 3}
       propertyPath: m_LocalPosition.x
@@ -569,7 +569,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3433602240187822889, guid: 1b8b0bd9cd5a07a48ae0e796566ec2c0, type: 3}
       propertyPath: m_Name
-      value: TireSpray (1)
+      value: TireSprayFX (1)
       objectReference: {fileID: 0}
     - target: {fileID: 5247037608205611746, guid: 1b8b0bd9cd5a07a48ae0e796566ec2c0, type: 3}
       propertyPath: m_LocalPosition.x
@@ -724,8 +724,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 3, y: 3, z: 3}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 21.12, y: 21.12, z: 21.12}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -772,7 +772,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3433602240187822889, guid: 1b8b0bd9cd5a07a48ae0e796566ec2c0, type: 3}
       propertyPath: m_Name
-      value: TireSpray (5)
+      value: TireSprayFX (5)
       objectReference: {fileID: 0}
     - target: {fileID: 5247037608205611746, guid: 1b8b0bd9cd5a07a48ae0e796566ec2c0, type: 3}
       propertyPath: m_LocalPosition.x
@@ -847,7 +847,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 1
-  m_Color: {r: 1, g: 0.95686275, b: 0.8392157, a: 1}
+  m_Color: {r: 0.9339622, g: 0.9705253, b: 1, a: 1}
   m_Intensity: 0.1
   m_Range: 10
   m_SpotAngle: 30
@@ -910,13 +910,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 966580168}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.40821788, y: -0.23456968, z: 0.10938163, w: 0.8754261}
+  m_LocalRotation: {x: 0.050378587, y: -0.123076476, z: 0.1881333, w: 0.9730982}
   m_LocalPosition: {x: 0, y: 3, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
+  m_LocalEulerAnglesHint: {x: 8.3, y: -12.88, z: 20.946}
 --- !u!114 &966580171
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1083,7 +1083,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3433602240187822889, guid: 1b8b0bd9cd5a07a48ae0e796566ec2c0, type: 3}
       propertyPath: m_Name
-      value: TireSpray (3)
+      value: TireSprayFX (3)
       objectReference: {fileID: 0}
     - target: {fileID: 5247037608205611746, guid: 1b8b0bd9cd5a07a48ae0e796566ec2c0, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1202,7 +1202,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3433602240187822889, guid: 1b8b0bd9cd5a07a48ae0e796566ec2c0, type: 3}
       propertyPath: m_Name
-      value: TireSpray
+      value: TireSprayFX
       objectReference: {fileID: 0}
     - target: {fileID: 5247037608205611746, guid: 1b8b0bd9cd5a07a48ae0e796566ec2c0, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1249,6 +1249,63 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 1b8b0bd9cd5a07a48ae0e796566ec2c0, type: 3}
+--- !u!1001 &6733962337938442308
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2648313148239376606, guid: 40b6096c9f707164d97d4c6f706f0ea6, type: 3}
+      propertyPath: m_Name
+      value: RainFX
+      objectReference: {fileID: 0}
+    - target: {fileID: 2685685010654210189, guid: 40b6096c9f707164d97d4c6f706f0ea6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 2685685010654210189, guid: 40b6096c9f707164d97d4c6f706f0ea6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 2685685010654210189, guid: 40b6096c9f707164d97d4c6f706f0ea6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 9.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2685685010654210189, guid: 40b6096c9f707164d97d4c6f706f0ea6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.4558996
+      objectReference: {fileID: 0}
+    - target: {fileID: 2685685010654210189, guid: 40b6096c9f707164d97d4c6f706f0ea6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.54223526
+      objectReference: {fileID: 0}
+    - target: {fileID: 2685685010654210189, guid: 40b6096c9f707164d97d4c6f706f0ea6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.49906743
+      objectReference: {fileID: 0}
+    - target: {fileID: 2685685010654210189, guid: 40b6096c9f707164d97d4c6f706f0ea6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.49906737
+      objectReference: {fileID: 0}
+    - target: {fileID: 2685685010654210189, guid: 40b6096c9f707164d97d4c6f706f0ea6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 97
+      objectReference: {fileID: 0}
+    - target: {fileID: 2685685010654210189, guid: 40b6096c9f707164d97d4c6f706f0ea6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -45
+      objectReference: {fileID: 0}
+    - target: {fileID: 2685685010654210189, guid: 40b6096c9f707164d97d4c6f706f0ea6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 45
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 40b6096c9f707164d97d4c6f706f0ea6, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -1265,3 +1322,4 @@ SceneRoots:
   - {fileID: 871545634}
   - {fileID: 1128443656}
   - {fileID: 573867366}
+  - {fileID: 6733962337938442308}

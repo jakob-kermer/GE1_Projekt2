@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 274820924178538308}
   - component: {fileID: 7734541979102728601}
   m_Layer: 0
-  m_Name: TireSpray
+  m_Name: TireSprayFX
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -26,7 +26,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3433602240187822889}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.8586169, y: -0.11303882, z: 0.065262824, w: -0.49572182}
+  m_LocalRotation: {x: 0.8586166, y: -0.11304116, z: 0.06526162, w: -0.49572197}
   m_LocalPosition: {x: 0.75, y: -0.25, z: 2}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -116,7 +116,7 @@ ParticleSystem:
     startLifetime:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 1
+      scalar: 0.7
       minScalar: 5
       maxCurve:
         serializedVersion: 2

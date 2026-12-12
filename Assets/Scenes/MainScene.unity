@@ -2469,7 +2469,7 @@ GameObject:
   m_Component:
   - component: {fileID: 208562273}
   m_Layer: 0
-  m_Name: Goal
+  m_Name: Target
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11574,7 +11574,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1399236698}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.0009697459, y: 0.67477685, z: 0.0008866447, w: 0.7380207}
+  m_LocalRotation: {x: -0.0009697455, y: 0.67477685, z: 0.0008866443, w: 0.7380207}
   m_LocalPosition: {x: 133.5, y: 6.5, z: -66.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0

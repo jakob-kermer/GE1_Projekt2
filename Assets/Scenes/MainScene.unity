@@ -1378,7 +1378,7 @@ GameObject:
   - component: {fileID: 116050101}
   - component: {fileID: 116050100}
   m_Layer: 0
-  m_Name: TruckFollowBehindShot
+  m_Name: 4_TruckFollowBehindShot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1481,7 +1481,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 116050098}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.0014937031, y: -0.75551873, z: -0.0017226085, w: 0.6551232}
+  m_LocalRotation: {x: -0.0016934376, y: 0.7624132, z: 0.0019952534, w: 0.64708525}
   m_LocalPosition: {x: 157.27, y: 6.4, z: -47.13}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -2693,16 +2693,61 @@ PlayableDirector:
     value: {fileID: 1922471018}
   m_ExposedReferences:
     m_References:
+    - 9612e8b00c0b2fa459986b70dc1db509: {fileID: 1591930500}
     - 943d7a3a94268f64283b44ed4390a449: {fileID: 2057517090}
     - 22bc2ea4b4fad6343a1115e020eda989: {fileID: 1399236700}
+    - 82be9c29cb8ba154aa7ae94234d07c24: {fileID: 1228704259}
+    - f967756f70f28234986d7be1aa82e144: {fileID: 116050099}
+    - 18416a3f15ec49840aeb2093864a9805: {fileID: 1228704259}
+    - 35c2337a222e2a14eb2619193ca63209: {fileID: 967167841}
+    - 3613154a61cbaa34ea25f6c65aa58dfd: {fileID: 1399236700}
+    - ad7ba672e83f4fc4e820b3949eccfcf3: {fileID: 116050099}
+    - c8e4d6ce7181ac44b8820e8b2518e602: {fileID: 2057517090}
+    - d50f50e61478c004f835cf4dcbbcaa90: {fileID: 116050099}
+    - b256598b3ab23dc4f96fe6dd5b770466: {fileID: 967167841}
+    - 4f0c1e58fd3b33b4d838234e8618764c: {fileID: 1591930500}
+    - 1ade4cce18f780b49811bcd22a8a1d88: {fileID: 2057517090}
+    - f9ddb6c408785444c950d77f6e140ed3: {fileID: 1228704259}
+    - e2b44b64abb5c0f4fbc6aeaea143486c: {fileID: 1228704259}
     - ecfbc087df16176429cafd3d23b6feed: {fileID: 967167841}
     - 1bbadc4148b94014a8da212ca2d0d712: {fileID: 116050099}
+    - f84314b56c1a79f42b82be2c771397f7: {fileID: 1399236700}
+    - b440d0f9c3117074880e8f9efc9d5d75: {fileID: 2057517090}
+    - baf7de700403e2844828e93db0d3e362: {fileID: 1591930500}
+    - 942674a44b3ccb9458ec8a2d4be2df82: {fileID: 2057517090}
+    - c4083477e82d54e47beeba2719f654e5: {fileID: 2057517090}
+    - d52761c5e6a829c45bdb57a92c33a1c1: {fileID: 1591930500}
+    - 1d48ea41977b1ad448ce738f0dbd5544: {fileID: 2057517090}
     - 3b0f56f2568bb4541b649567531985d3: {fileID: 7404666279038595314}
+    - 03105a9297416544a8bc7257dfc3db10: {fileID: 1228704259}
+    - 8a000a0415b8eee4e881b76ab8d494c7: {fileID: 116050099}
+    - 0cb6609ed3470934e9aa2b45b5403582: {fileID: 1399236700}
+    - b1fb8e5690d3cfe4cbb073c347fa004b: {fileID: 967167841}
     - 5d4e844d08e46ae40bdd274e6cbdc2ab: {fileID: 1591930500}
+    - dccdd9d35a2b30e40b954103c62883ce: {fileID: 116050099}
+    - f859c4bff0c952247bcbf46248db7393: {fileID: 967167841}
+    - 539e9dfadb9d1354fa0e9b41c613045b: {fileID: 1399236700}
+    - 7aa605aba28493f488c5225ca431bcc5: {fileID: 1228704259}
+    - 6996e73ab830e6b4389c669de49aeafb: {fileID: 1399236700}
+    - 1951cd329bcd3d745b98140b9b8003cc: {fileID: 1591930500}
+    - 4ebdfb6935fcb35429f8cf13b7f28bb1: {fileID: 116050099}
     - 244bf2a9ce7cfe34c9d964f1b86cfada: {fileID: 0}
+    - 1b8db3c5663e7454e9e574ffd3307670: {fileID: 1228704259}
+    - b3fe4929ea78e5041af85a001ac632bf: {fileID: 967167841}
+    - 7cfb479e45b48a94fac1e4368a0dd6f8: {fileID: 967167841}
     - 06b9eae1acf58bb42aa522109415c1f0: {fileID: 472973023}
+    - 875cfccf58d87f04aac084a8c076ee72: {fileID: 967167841}
+    - ac8eac40217ae89479d197cdaa96582a: {fileID: 2057517090}
     - e9e56cac643d4204aa3dcb68149617be: {fileID: 1631667239}
+    - 9b887e1b2b31de24885116cb7609b335: {fileID: 2057517090}
+    - 66601979b6d4eaf42a60641c611f482a: {fileID: 1399236700}
+    - b64fd1e4e828d1e4e9a4df5ce0f0b40b: {fileID: 116050099}
+    - c3b462b4004e7894abfe07119489fbaa: {fileID: 967167841}
+    - 05aba237a8e88a944888652631f35225: {fileID: 1399236700}
+    - 907977ae1d33c254584dcb5a641fee35: {fileID: 1591930500}
+    - 3a3698c0c9ff39f43b4303692970f7be: {fileID: 1228704259}
     - 624b08dbce4d8db49a879b2b8d57dfc0: {fileID: 1228704259}
+    - a06659d5d99af164699c7854468dd4cd: {fileID: 116050099}
 --- !u!1001 &212889294
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4692,7 +4737,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 472973021}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.004057518, y: -0.7462682, z: 0.004549155, w: 0.6656175}
+  m_LocalRotation: {x: 0.0027662478, y: 0.73348755, z: -0.0029851932, w: 0.6796908}
   m_LocalPosition: {x: 143, y: 7.445937, z: -51.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -7398,7 +7443,7 @@ AudioSource:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 820189322}
-  m_Enabled: 0
+  m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
@@ -8526,7 +8571,7 @@ GameObject:
   - component: {fileID: 967167841}
   - component: {fileID: 967167842}
   m_Layer: 0
-  m_Name: FrogPerspective
+  m_Name: 3_FrogPerspectiveShot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8919,12 +8964,12 @@ Transform:
   m_Children:
   - {fileID: 472973024}
   - {fileID: 1631667240}
-  - {fileID: 1399236701}
-  - {fileID: 116050102}
-  - {fileID: 1228704262}
   - {fileID: 1591930501}
+  - {fileID: 1399236701}
   - {fileID: 2057517091}
   - {fileID: 967167840}
+  - {fileID: 116050102}
+  - {fileID: 1228704262}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &999607211
@@ -11792,7 +11837,7 @@ GameObject:
   - component: {fileID: 1228704261}
   - component: {fileID: 1228704260}
   m_Layer: 0
-  m_Name: TruckFollowFrontShot
+  m_Name: 5_TruckFollowFrontShot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11895,7 +11940,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1228704258}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.0027468482, y: -0.7758961, z: -0.0033784315, w: 0.6308457}
+  m_LocalRotation: {x: -0.0023902275, y: 0.766263, z: 0.0028505784, w: 0.6425164}
   m_LocalPosition: {x: 149.49, y: 6.17, z: -44.41}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -12846,7 +12891,7 @@ GameObject:
   - component: {fileID: 1399236699}
   - component: {fileID: 1399236702}
   m_Layer: 0
-  m_Name: TruckFollowShot
+  m_Name: 1_TruckFollowShot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12932,7 +12977,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1399236698}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.0019992217, y: -0.64140236, z: -0.0016714091, w: 0.7672003}
+  m_LocalRotation: {x: -0.00096974586, y: 0.67477685, z: 0.0008866447, w: 0.7380207}
   m_LocalPosition: {x: 133.5, y: 6.5, z: -66.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -14216,7 +14261,7 @@ GameObject:
   - component: {fileID: 1591930499}
   - component: {fileID: 1591930502}
   m_Layer: 0
-  m_Name: TruckSideShot
+  m_Name: 6_TruckSideShot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14293,7 +14338,7 @@ Transform:
   m_GameObject: {fileID: 1591930498}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.7071068, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 85.08076, y: 6.1, z: -56.379986}
+  m_LocalPosition: {x: 227.04, y: 6.1, z: -56.38}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -16817,7 +16862,7 @@ GameObject:
   - component: {fileID: 2057517090}
   - component: {fileID: 2057517092}
   m_Layer: 0
-  m_Name: TargetPOVShot
+  m_Name: 2_TargetPOVShot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
